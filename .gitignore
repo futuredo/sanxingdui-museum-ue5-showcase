@@ -1,0 +1,45 @@
+# Unreal Engine generated files
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+
+# IDE / build system
+*.sln
+*.xcodeproj
+*.xcworkspace
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.userprefs
+
+# Logs / temp / OS noise
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Packaging outputs and source control helpers
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+SourceControl/
+Autosaves/
+StagedBuilds/
+Builds/
+dist/
+out/
+
+# Media and other large runtime payloads
+Content/Movies/
+*.mp4
+*.mov
+*.avi
+*.mkv
